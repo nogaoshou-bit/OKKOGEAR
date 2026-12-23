@@ -20,3 +20,7 @@ Open http://localhost:3000. `npm run init` creates local configuration and place
 - Set up Stripe or PayPal credentials in local `config/test.yml` and `config/production.yml` before accepting payments.
 
 Build the static storefront with `npm run build`.
+
+## GitHub Pages
+
+Every push to `main` builds the storefront and publishes the generated static files to the configured Pages source (the `main` branch root). The site is served at https://nogaoshou-bit.github.io/OKKOGEAR/.

@@ -1,0 +1,51 @@
+name: Deploy GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - name: Install dependencies
+        run: npm ci
+      - name: Initialize local configuration
+        run: npm run init
+      - name: Compile CSS
+        run: npx @tailwindcss/cli -i ./views/css/styles.css -o ./public/css/styles.css --minify
+      - name: Generate static site
+        run: npm run build
+        env:
+          ENV: production
+      - name: Prepare project-site paths
+        run: node scripts/prepare_github_pages.js build /OKKOGEAR
+        env:
+          GITHUB_PAGES_URL: https://nogaoshou-bit.github.io/OKKOGEAR/
+      - name: Publish static files to the configured Pages branch
+        run: |
+          cp -a build/. .
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "GitHub Pages output is already up to date."
+            exit 0
+          fi
+          git commit -m "Deploy GitHub Pages"
+          git push
