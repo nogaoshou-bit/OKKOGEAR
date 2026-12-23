@@ -1,0 +1,15 @@
+title: Basecamp Scent Candle
+branded: true
+featuring_product: true
+sale: false
+out_of_stock: false
+exclude_from_catalog: false
+colors:
+  - White
+  - Sandstone
+  - Charcoal
+use_color_names_in_select: false
+price:
+  USD: 24.99
+compare_at_price_offset: 4.0
+price_rounding_cents: [49, 99]

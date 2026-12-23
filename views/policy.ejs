@@ -1,0 +1,7 @@
+<%- include('templates/header') %>
+<% try { %>
+  <%- include(`templates/policies/i18n/${language}/${policy}`) %>
+<% } catch  { %>
+  <%- include(`templates/policies/${policy}`) %>
+<% } %>
+<%- include('templates/footer') %>

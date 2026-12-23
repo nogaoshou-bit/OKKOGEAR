@@ -1,0 +1,73 @@
+company: OKKOGEAR
+emoji: "◆"
+domain: okkogear.com
+email: hello@okkogear.com
+mainBgColor: bg-[#151d17]
+headerTitleClass: text-2xl font-black tracking-[0.18em] text-[#f4f1e8]
+pageTitleColor: text-[#1b251d]
+mainBtnColor: bg-[#d6ff43] hover:bg-[#c7ef38] active:bg-[#b3d82f] text-[#151d17]
+secondBtnColor: bg-[#6c765f] hover:bg-[#59634d] active:bg-[#46513d]
+linkColor: text-[#59634d] dark:text-[#d6ff43] hover:text-[#252e26]
+heroImg: hero.webp
+aboutImg: about.webp
+sloganHTML: |-
+  <p class="mb-5 text-xs font-bold uppercase tracking-[0.32em] text-[#d6ff43]">Built for the long way out</p>
+  <h2 class="max-w-xl text-5xl font-black leading-[0.95] tracking-tight text-[#f4f1e8] sm:text-7xl">
+    GEAR THAT<br />
+    <span class="text-[#d6ff43]">GOES FURTHER.</span>
+  </h2>
+  <p class="mt-6 max-w-lg text-lg leading-8 text-[#cbd1c5] sm:text-xl">Reliable field essentials, tested for weekends, expeditions, and everything between.</p>
+about: |-
+  OKKOGEAR exists for people who choose the less-traveled route. We focus on straightforward, dependable gear that works hard without excess.
+  Every piece is selected for utility, durability, and clean field-tested design. From the first light out of camp to the last mile home, we want your kit to stay ready.
+testimonials:
+  - review: The Range Field Cap fits perfectly and has held up through wet weekends and dusty trail days. Exactly the kind of gear I want in my kit.
+    author: Sarah L
+  - review: Clean design, fast shipping, and a product that feels genuinely useful. OKKOGEAR gets the details right.
+    author: David M
+  - review: The Basecamp candle makes the gear room feel like camp. Simple, well-made, and nothing unnecessary.
+    author: Jessica R
+workingDays: 'Monday–Friday'
+workingHours: '9am–5pm EST'
+defaultCountry: US
+currencyUnit: USD
+locale: en-US
+defaultLanguage: 'en'
+supportedLanguages: [en, de, fr, nl, es, it, pt, pl, uk]
+supportedCurrencies: [USD, GBP, EUR]
+# supportedCurrencies: [USD, GBP, EUR, AUD, CAD, NZD, PLN, UAH, CZK, DKK, HUF, NOK, RON, SEK]
+supportedCountries: [
+  AU, # Australia
+  AT, # Austria
+  BE, # Belgium
+  BG, # Bulgaria
+  CA, # Canada
+  HR, # Croatia
+  CY, # Cyprus
+  CZ, # Czechia
+  DK, # Denmark
+  EE, # Estonia
+  FI, # Finland
+  FR, # France
+  DE, # Germany
+  GR, # Greece
+  HU, # Hungary
+  IE, # Ireland
+  IT, # Italy
+  LV, # Latvia
+  LT, # Lithuania
+  LU, # Luxembourg
+  MT, # Malta
+  NL, # Netherlands
+  NZ, # New Zealand
+  PL, # Poland
+  PT, # Portugal
+  RO, # Romania
+  SK, # Slovakia
+  SI, # Slovenia
+  ES, # Spain
+  SE, # Sweden
+  UA, # Ukraine
+  GB, # United Kingdom
+  US, # United States
+]

@@ -1,0 +1,48 @@
+<%- include('templates/header') %>
+<%- include('templates/home/hero') %>
+<section class="mx-5 mb-12 grid grid-cols-2 border-y border-[#1b251d]/15 lg:mx-8 lg:grid-cols-4" aria-label="Store benefits">
+  <div class="border-r border-[#1b251d]/15 px-4 py-5 lg:px-7">
+    <p class="text-xs font-black uppercase tracking-[0.18em]">Field Ready</p>
+    <p class="mt-1 text-sm text-[#66705f]">Built to perform</p>
+  </div>
+  <div class="px-4 py-5 lg:border-r lg:border-[#1b251d]/15 lg:px-7">
+    <p class="text-xs font-black uppercase tracking-[0.18em]">Easy Returns</p>
+    <p class="mt-1 text-sm text-[#66705f]">30-day policy</p>
+  </div>
+  <div class="border-r border-t border-[#1b251d]/15 px-4 py-5 lg:border-t-0 lg:px-7">
+    <p class="text-xs font-black uppercase tracking-[0.18em]">Secure Pay</p>
+    <p class="mt-1 text-sm text-[#66705f]">Fast checkout</p>
+  </div>
+  <div class="border-t border-[#1b251d]/15 px-4 py-5 lg:border-t-0 lg:px-7">
+    <p class="text-xs font-black uppercase tracking-[0.18em]">Trail Support</p>
+    <p class="mt-1 text-sm text-[#66705f]">Real-world help</p>
+  </div>
+</section>
+<% if (hasTestimonials) { %>
+  <%- include('templates/home/testimonials') %>
+<% } %>
+<% featuredProducts.forEach((product) => { %>
+  <%- include('templates/products/featuring_product', {product}) %>
+<% }) %>
+<hr class="mx-auto w-1/2 bg-black dark:bg-white" />
+
+<section id="products" class="my-12 scroll-mt-20 px-6 lg:px-8">
+  <div class="mb-8 flex items-end justify-between border-b border-[#1b251d]/15 pb-5">
+    <div>
+      <p class="text-xs font-black uppercase tracking-[0.28em] text-[#66705f]">Shop the range</p>
+      <h2 class="mt-2 text-4xl font-black sm:text-5xl <%- site.pageTitleColor %>"><%= t('nav.shop') %></h2>
+    </div>
+  </div>
+  <div class="mx-auto max-w-7xl">
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 max-xl:gap-4 gap-6">
+    <% products.forEach((product) => { %>
+      <% if (!product.exclude_from_catalog) { %>
+        <%- include('templates/products/catalog_product', {product, isHomePage: true}) %>
+      <% } %>
+    <% }) %>
+    </div>
+  </div>
+</section>
+<%- include('templates/home/about_us') %>
+<%- include('templates/home/contact_form') %>
+<%- include('templates/footer') %>
